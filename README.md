@@ -8,7 +8,7 @@
 
 Im learning slowly
 <p align="center">
-<img src="https://skillicons.dev/icons?i=lua,js,python,java,nodejs,git,github,docker" />
+<img src="https://skillicons.dev/icons?i=lua,js,python,nodejs,git,github,docker" />
 <img src="https://img.shields.io/badge/-Bash-000000?style=flat&logo=gnubash&logoColor=white" width="24%"/>
 </p>
 
